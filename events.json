@@ -2,132 +2,6 @@
   "checkedOn": "2026-11-30",
   "events": [
     {
-      "start": "2026-11-24",
-      "end": "2026-11-24",
-      "place": "FOSNAVÅG",
-      "description": "Slik takler du IDIOTENE PÅ JOBBEN! 2. På Konserthuset"
-    },
-    {
-      "start": "2026-11-24",
-      "end": "2026-11-24",
-      "place": "VALLDAL",
-      "description": "Boklansering: Tafjordfjella. Funn etter det første folket av Astor Furseth og Runar Hole på Fjord bibliotek - Valldal."
-    },
-    {
-      "start": "2026-11-24",
-      "end": "2026-11-24",
-      "place": "ÅLESUND",
-      "description": "Erlend Gunstveit - My Nashville Christmas To You på Løvenvold Theater."
-    },
-    {
-      "start": "2026-11-25",
-      "end": "2026-11-25",
-      "place": "STRANDA",
-      "description": "Sparebanken Møre - Tonje Glimmerdal. Storfjord kulturhus."
-    },
-    {
-      "start": "2026-11-26",
-      "end": "2026-11-26",
-      "place": "FOSNAVÅG",
-      "description": "Sparebanken Møre - Tonje Glimmerdal. Konserthuset."
-    },
-    {
-      "start": "2026-11-27",
-      "end": "2026-12-06",
-      "place": "ÅLESUND",
-      "description": "Putti Plutti Pott med Jugendteateret/Ålesund kulturskole. Parken kulturhus."
-    },
-    {
-      "start": "2026-11-27",
-      "end": "2026-11-27",
-      "place": "SLYNGSTAD",
-      "description": "«Lys i mørketid» med SANS på Utegarden."
-    },
-    {
-      "start": "2026-11-27",
-      "end": "2026-11-27",
-      "place": "FOSNAVÅG",
-      "description": "Zimmermann julekonsert. Konserthuset."
-    },
-    {
-      "start": "2026-11-27",
-      "end": "2026-11-27",
-      "place": "ÅLESUND",
-      "description": "Birk Bream & Rumi Rafael på Venterommet - Terminalen."
-    },
-    {
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "place": "ÅLESUND",
-      "description": "The Good The Bad and The Zugly på Terminalen byscene."
-    },
-    {
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "place": "ÅLESUND",
-      "description": "\"For vår jord\" i Borgund kyrkje. Konsert med Anita Skorgan, Karoline Krüger og Sara Skorgan Teigen."
-    },
-    {
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "place": "FIKSDAL",
-      "description": "«Lys i mørketid» med SANS i Gamlefjøsen på Hjellmyra Gård."
-    },
-    {
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "place": "FIKSDAL",
-      "description": "Julegrantenning ved Bygdabua. Arr.: Fiksdal/Rekdal Janitsjar."
-    },
-    {
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "place": "TRESFJORD",
-      "description": "Julemesse på Tresfjord fleirbrukshus. Arr.: Tresfjord bygdekvinnelag."
-    },
-    {
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "place": "SKODJE",
-      "description": "Førjulsallsong og julegrantenning ved Gomerhuset med Skodje skulekorps, Eli-Marita Håker og Knut Ivar Bøe. Arr. Intro/Fjord Cadenza."
-    },
-    {
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "place": "ÅLESUND",
-      "description": "Adventskonsert med Ålesund symfoniorkester. Ålesund kirke."
-    },
-    {
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "place": "ÅLESUND",
-      "description": "Zimmermann - Julekonsert på Løvenvold Theater."
-    },
-    {
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "place": "SKODJE",
-      "description": "Adventskonsert med Skodje blandakor på Skodje omsorgssenter. Arrangør: Skodje Røde kors."
-    },
-    {
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "place": "ÅLESUND",
-      "description": "Julekonsert med Mannskoret Varde i Borgund kirke. Gjestar: Ytre Suløens Jass-ensemble og Tricia Boutté."
-    },
-    {
-      "start": "2026-11-29",
-      "end": "2026-11-29",
-      "place": "EIDET",
-      "description": "Adventskonsert med Vatne Tennfjord Musikkorps på Eidet kulturhall."
-    },
-    {
-      "start": "2026-11-30",
-      "end": "2026-11-30",
-      "place": "STORDAL",
-      "description": "Julekonsert med Big Valley Voices i Stordal kyrkje."
-    },
-    {
       "start": "2026-12-01",
       "end": "2026-12-01",
       "place": "ÅLESUND",
@@ -582,6 +456,138 @@
       "end": "2027-02-05",
       "place": "ÅLESUND",
       "description": "Finn tre feil - Sørensen/Nelvik/Riis. Parken kulturhus."
+    },
+    {
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "place": "ÅLESUND",
+      "description": "Hilde Marie Kjersem med venner på Løvenvold Theater."
+    },
+    {
+      "start": "2027-02-10",
+      "end": "2027-02-10",
+      "place": "BRATTVÅG",
+      "description": "Janove live 2027, på ID-huset."
+    },
+    {
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "place": "ÅLESUND",
+      "description": "Oscar Danielson - Solo. Foajeen Parken kulturhus."
+    },
+    {
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "place": "ÅLESUND",
+      "description": "Hvis Gud Vil - En standupforestilling av Galvan Mehidi. Parken kulturhus."
+    },
+    {
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "place": "ÅLESUND",
+      "description": "Nils-Ingar Aadne - \"Tenk det\", standup på Løvenvold Theater."
+    },
+    {
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "place": "ÅLESUND",
+      "description": "Janove på Terminalen byscene."
+    },
+    {
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "place": "ÅLESUND",
+      "description": "\"Jazzy Sassy Night\" med Soulsisters og Hilde Louise Asbjørnsen på Terminalen byscene."
+    },
+    {
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "place": "ÅLESUND",
+      "description": "Gospelfest - Aalesund Gospelkor. Parken kulturhus."
+    },
+    {
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "place": "ÅLESUND",
+      "description": "Konsert med Lille Caesar på Løvenvold Theater."
+    },
+    {
+      "start": "2027-02-18",
+      "end": "2027-02-20",
+      "place": "ÅLESUND",
+      "description": "André Ulveseter - \"Uten sammenheng for øvrig\", standup på Løvenvold Theater."
+    },
+    {
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "place": "ÅLESUND",
+      "description": "Motorpsycho på Terminalen byscene."
+    },
+    {
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "place": "SKODJE",
+      "description": "I form til NM? på Gomerhuset. Arr. Musikklaget Brage."
+    },
+    {
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "place": "STRANDA",
+      "description": "Slik takler du IDIOTENE på jobben 2! Storfjord kulturhus."
+    },
+    {
+      "start": "2027-03-12",
+      "end": "2027-03-12",
+      "place": "ÅLESUND",
+      "description": "Ylva - Maskulin Tour på Terminalen byscene."
+    },
+    {
+      "start": "2027-03-12",
+      "end": "2027-03-12",
+      "place": "ÅLESUND",
+      "description": "BMI presenterer: Verdens Beste Show 3 på Løvenvold Theater."
+    },
+    {
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "place": "ÅLESUND",
+      "description": "Linda Eide: Livet er eit språksjov på Løvenvold Theater."
+    },
+    {
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "place": "ÅLESUND",
+      "description": "Synne Vo \"Her vil e vær\" på Terminalen byscene."
+    },
+    {
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "place": "ÅLESUND",
+      "description": "Maggie Reilly på Terminalen byscene."
+    },
+    {
+      "start": "2027-04-02",
+      "end": "2027-04-02",
+      "place": "ÅLESUND",
+      "description": "Mandalai Lamas på Terminalen byscene."
+    },
+    {
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "place": "ÅLESUND",
+      "description": "The Buzz Lovers - Nirvana Tribute på Terminalen byscene."
+    },
+    {
+      "start": "2027-04-09",
+      "end": "2027-04-09",
+      "place": "ÅLESUND",
+      "description": "Hans Magne Skard – «Skruball», standup på Løvenvold Theater."
+    },
+    {
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "place": "VATNE",
+      "description": "Bygdafestival 2027, familiearrangement på dagtid, konsert med Green Machine, BeatleJuice og Tina Celebration på kveldstid."
     }
   ]
 }
