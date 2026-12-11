@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-11",
   "events": [
     {
       "start": "2026-12-01",
@@ -422,6 +422,12 @@
       "description": "Aktiv Dödshjel på Terminalen byscene."
     },
     {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "place": "SKODJE",
+      "description": "“Den store husbyggarrørsla” - Kåseri Nils Seland. Arr: Skodje pensjonistlag i samarbeid med SFUL. På Gomerhuset."
+    },
+    {
       "start": "2027-01-29",
       "end": "2027-01-29",
       "place": "ÅLESUND",
@@ -582,12 +588,6 @@
       "end": "2027-04-09",
       "place": "ÅLESUND",
       "description": "Hans Magne Skard – «Skruball», standup på Løvenvold Theater."
-    },
-    {
-      "start": "2027-04-10",
-      "end": "2027-04-10",
-      "place": "VATNE",
-      "description": "Bygdafestival 2027, familiearrangement på dagtid, konsert med Green Machine, BeatleJuice og Tina Celebration på kveldstid."
     }
   ]
 }
