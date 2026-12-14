@@ -2,204 +2,6 @@
   "checkedOn": "2026-12-14",
   "events": [
     {
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "place": "ÅLESUND",
-      "description": "Deilig er jorden i Ålesund kirke. Med Rein Alexander, Elisabeth Andreassen og Kim Rysstad."
-    },
-    {
-      "start": "2026-12-01",
-      "end": "2026-12-01",
-      "place": "ÅLESUND",
-      "description": "\"Dona Nobis Pacem\" - en fredfull adventskonsert med Voxing, Håvard Sveås og Kåre Nymark jr på trompet i Spjelkavik kyrkje. Arr. Spjelkavik kyrkje."
-    },
-    {
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "place": "ÅLESUND",
-      "description": "Julekonsert med allsang i Volsdalen kirke. Volsdalen salme- og lovsangskor med gjestesolistar og gjesteorkester."
-    },
-    {
-      "start": "2026-12-02",
-      "end": "2026-12-02",
-      "place": "ØRSKOG",
-      "description": "Salmekveld med Skodje kyrkjekor i Ørskog kyrkje. Allsong, korsong, mat og prat."
-    },
-    {
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "place": "LIABYGDA",
-      "description": "Julekonsert med Big Valley Voices i Liabygda kyrkje."
-    },
-    {
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "place": "ÅLESUND",
-      "description": "Medan vi ventar, julekonsert med SKRUK i Ålesund kirke."
-    },
-    {
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "place": "ÅLESUND",
-      "description": "Adventskonsert med Tomra Brass Band, Magne Fremmerlid og Charlotte Fongen i Spjelkavik kirke. Arr: Tomra Brass Band."
-    },
-    {
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "place": "EIDET",
-      "description": "\"Stjernedryss\", juleshow på Eidet kulturhall med Stine Hole Ulla, Alisa Ilinskaya, Brattvåg Janitsjar og trommeorkestet. Arr. Vatne hornmusikklag."
-    },
-    {
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "place": "ÅLESUND",
-      "description": "Kamelen på Terminalen byscene."
-    },
-    {
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "place": "BRATTVÅG",
-      "description": "Hanne Sørvaag’s julekonsert - Christmas Lights. På ID-huset."
-    },
-    {
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "place": "VESTNES",
-      "description": "Adventskonsert i Vestnes kirke med Tomra Brass Band, Magne Fremmerlid og Charlotte Fongen."
-    },
-    {
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "place": "VESTNES",
-      "description": "Tradisjonell adventskonsert i Vestnes kirke med lokale korps og kor. Arr: Tomra Brass Band."
-    },
-    {
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "place": "ÅLESUND",
-      "description": "Marie Løvås Duo på Løvenvold Theater."
-    },
-    {
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "place": "ÅLESUND",
-      "description": "Saxofonisten Trygve Seim og pianisten Andreas Utnem på Sobra scene."
-    },
-    {
-      "start": "2026-12-06",
-      "end": "2026-12-06",
-      "place": "STRANDA",
-      "description": "Julekonsert med Emil Solli-Tangen m/band og hundrevis av levende lys. Kulturhuset."
-    },
-    {
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "place": "STORDAL",
-      "description": "Jul i kulturskulen, konsert i Stordalshallen. Arr. Fjord kulturskule."
-    },
-    {
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "place": "ØRSKOG",
-      "description": "“Julegrana fortel” på Ørskog kulturhus. Juleførestilling av Øystein Vestre med elevane frå Ørskog skule. Arr: FAU Ørskog skule."
-    },
-    {
-      "start": "2026-12-08",
-      "end": "2026-12-08",
-      "place": "ÅLESUND",
-      "description": "Ylvis & Calle - Et juleshow. Parken kulturhus."
-    },
-    {
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "place": "HILDRE",
-      "description": "Lokale eldsjeler i samarbeid med soknerådet arrangerer songkveldar i Hildre kyrkje. Allsong m/forsongargruppe og band. Piano, gitar, bass, slagverk. Salmar og andre songar."
-    },
-    {
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "place": "ÅLESUND",
-      "description": "Juleoperapub med Stephanie Lippert, Hallvar Djupvik og pianist Hallvard Fremstad på Fabrikken kulturscene."
-    },
-    {
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "place": "ÅLESUND",
-      "description": "Emil Solli-Tangen // Midnatt. Parken kulturhus."
-    },
-    {
-      "start": "2026-12-09",
-      "end": "2026-12-09",
-      "place": "ÅLESUND",
-      "description": "Neon Ion på Venterommet - Terminalen."
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "place": "ÅLESUND",
-      "description": "Alexandra Rotan - Jula er her. Parken kulturhus."
-    },
-    {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "place": "STORDAL",
-      "description": "Adventskonsert i Stordal kyrkje. Arr. Stordal skulekorps."
-    },
-    {
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "place": "ÅLESUND",
-      "description": "Leprous på Terminalen byscene."
-    },
-    {
-      "start": "2026-12-11",
-      "end": "2026-12-11",
-      "place": "ÅLESUND",
-      "description": "Gjermund Larsen trio - Christmas Sessions. Foajeen Parken kulturhus."
-    },
-    {
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "place": "BRATTVÅG",
-      "description": "Den siste Jævelungen // Magnus Jackson Krogh. På ID-huset."
-    },
-    {
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "place": "ÅLESUND",
-      "description": "Velvet Christmas - Aalesund Big Band / Piker, Vin og Sang. Parken kulturhus."
-    },
-    {
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "place": "VESTNES",
-      "description": "Julejazz med Maria Vik band på MaRitz kafeteria."
-    },
-    {
-      "start": "2026-12-12",
-      "end": "2026-12-13",
-      "place": "ÅLESUND",
-      "description": "\"Den vesle bygda som gløymde at det var jul\" på Arbeideren. Arr. Teatret Vårt."
-    },
-    {
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "place": "SKODJE",
-      "description": "“Juleklang i strenger og stemmer”, julekonsert med Skodje blandakor, gjesteartist Ketil Strand, Knøttekoret og Barnegospel."
-    },
-    {
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "place": "ÅLESUND",
-      "description": "Christel Alsos - I den kalde vinter. Parken kulturhus."
-    },
-    {
-      "start": "2026-12-13",
-      "end": "2026-12-13",
-      "place": "ÅLESUND",
-      "description": "Julekonsert med Velledalskoret og Posh trio på Løvenvold Theater."
-    },
-    {
       "start": "2026-12-15",
       "end": "2026-12-15",
       "place": "STRANDA",
@@ -356,6 +158,12 @@
       "description": "John Hammersmark - Det kan alltid bli verre. Parken kulturhus."
     },
     {
+      "start": "2027-01-11",
+      "end": "2027-01-11",
+      "place": "ÅLESUND",
+      "description": "Elin Tvedt: Sårbar styrke, Arr: Mental Helse Ålesund. Parken kulturhus."
+    },
+    {
       "start": "2027-01-13",
       "end": "2027-01-13",
       "place": "ÅLESUND",
@@ -384,6 +192,12 @@
       "end": "2027-01-16",
       "place": "ÅLESUND",
       "description": "Krusedullmakar - musikalsk framsyning på Sobra scene. Med Håkon Hagen Knudsen (tekst, komposisjon, treblås og elektronikk), Camilla Hole (treblås) og Siril Malmedal Hauge (vokal og fløyte)."
+    },
+    {
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "place": "ÅLESUND",
+      "description": "Jazzsirkelen x Parken kulturhus: Jacob Young trio m/Tore Brunborg. I Foajeen Parken kulturhus."
     },
     {
       "start": "2027-01-17",
@@ -422,10 +236,40 @@
       "description": "Aktiv Dödshjel på Terminalen byscene."
     },
     {
+      "start": "2027-01-23",
+      "end": "2027-01-24",
+      "place": "ÅLESUND",
+      "description": "Nyttårskonserten med Ålesund symfoniorkester. Parken kulturhus."
+    },
+    {
       "start": "2027-01-28",
       "end": "2027-01-28",
       "place": "SKODJE",
       "description": "“Den store husbyggarrørsla” - Kåseri Nils Seland. Arr: Skodje pensjonistlag i samarbeid med SFUL. På Gomerhuset."
+    },
+    {
+      "start": "2027-01-28",
+      "end": "2027-01-30",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival. Parken kulturhus."
+    },
+    {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival: Hvis det skulle komme et menneske - Thomas Korsgaard og Janne Drangsholt. Parken kulturhus."
+    },
+    {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival: Førstelinja - Heidi Linde og Solveig Kloppen. Parken kulturhus."
+    },
+    {
+      "start": "2027-01-28",
+      "end": "2027-01-28",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival: Elskov mellom linjene - Gunnhild Øyehaug, Margreth Olin og Bjørn Vatne. Parken kulturhus."
     },
     {
       "start": "2027-01-29",
@@ -444,6 +288,30 @@
       "end": "2027-01-30",
       "place": "ÅLESUND",
       "description": "Humorgalla med Nora Svenningsen, Egil Skurdal og Henrik Bjørnson på Løvenvold Theater."
+    },
+    {
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival: Språkbruk - Runar Gudnason. I Foajeen Parken kulturhus."
+    },
+    {
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival: Vinden gjennom oss - Gaute Heivoll. Foajeen Parken kulturhus."
+    },
+    {
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival: Verden sett fra Moskva - Gro Holm. Parken kulturhus."
+    },
+    {
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "place": "ÅLESUND",
+      "description": "Ålesund Litteraturfestival: Ta telling med Elling - Per Chr. Ellefsen og Tom Stalsberg. Parken kulturhus."
     },
     {
       "start": "2027-01-31",
@@ -588,6 +456,30 @@
       "end": "2027-04-09",
       "place": "ÅLESUND",
       "description": "Hans Magne Skard – «Skruball», standup på Løvenvold Theater."
+    },
+    {
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "place": "VATNE",
+      "description": "Bygdafestival 2027, familiearrangement på dagtid, konsert med Green Machine, BeatleJuice og Tina Celebration på kveldstid."
+    },
+    {
+      "start": "2027-04-16",
+      "end": "2027-04-16",
+      "place": "ÅLESUND",
+      "description": "HOPE, hurper og heltinner – Et historisk humorshow på Løvenvold Theater."
+    },
+    {
+      "start": "2027-05-28",
+      "end": "2027-05-28",
+      "place": "ÅLESUND",
+      "description": "Warriors of Steel på Terminalen byscene."
+    },
+    {
+      "start": "2027-05-28",
+      "end": "2027-05-29",
+      "place": "STETTE",
+      "description": "Stettevikfestivalen med bl.a. D.D.E., Staut og Trang Fødsel."
     }
   ]
 }
