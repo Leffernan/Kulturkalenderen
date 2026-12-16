@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-15",
+  "checkedOn": "2026-12-17",
   "events": [
     {
       "start": "2026-12-15",
@@ -228,6 +228,12 @@
       "end": "2027-01-23",
       "place": "ÅLESUND",
       "description": "Høyt & Lavt - BAdesKen og Rune Nilson på Løvenvold Theater."
+    },
+    {
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "place": "VESTNES",
+      "description": "Nyttårskonsert med Vestnes Musikklag på Myra kulturbygg. Gjesteartistar er Åvai Bedehuset Band."
     },
     {
       "start": "2027-01-23",
